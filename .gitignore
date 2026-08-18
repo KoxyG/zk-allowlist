@@ -1,4 +1,5 @@
 node_modules/
+rust_witness_gen/target/
 
 # circom build output
 allowlist_js/
