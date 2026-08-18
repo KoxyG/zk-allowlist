@@ -1,0 +1,17 @@
+node_modules/
+
+# circom build output
+allowlist_js/
+*.r1cs
+*.sym
+*.wtns
+
+# trusted setup / proving keys (large, regeneratable)
+*.ptau
+*.zkey
+
+# local test fixtures/output
+input.json
+proof.json
+public.json
+verification_key.json
