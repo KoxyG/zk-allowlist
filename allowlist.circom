@@ -11,7 +11,7 @@ template AnonymousAllowlistClaim(nLevels) {
     signal input identitySecret;
     signal input identityNullifier;
     signal input pathElements[nLevels];
-    signal input pathIndices[nLevels]; 
+    signal input pathIndices[nLevels];
 
     // 1. Calculate the Identity Leaf
     component leafHasher = Poseidon(2);
@@ -39,7 +39,7 @@ template AnonymousAllowlistClaim(nLevels) {
         currentLevelHash[i + 1] <== hashers[i].out;
     }
 
-    // 4. Enforce that the calculated root matches the public root
+    // 4. Enforce that the calculated root matches the public roo
     merkleRoot === currentLevelHash[nLevels];
 }
 

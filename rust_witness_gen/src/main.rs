@@ -37,9 +37,9 @@ fn main() {
     for i in 0..20 {
         let sibling_str = format!("5555555555555555{}", i);
         let sibling_fr = Fr::from_str(&sibling_str).unwrap();
-        
+
         let direction = (i % 2) as u8; // Alternates left/right for testing
-        
+
         path_elements.push(sibling_str);
         path_indices.push(direction);
 
